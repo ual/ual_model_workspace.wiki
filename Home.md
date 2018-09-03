@@ -1,1 +1,1 @@
-Welcome to the urbansim_parcel_bayarea wiki!
+[Git workflows and tips](https://github.com/ual/urbansim_parcel_bayarea/wiki/Git-workflows-and-tips)
