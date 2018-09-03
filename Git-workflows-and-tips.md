@@ -32,7 +32,7 @@ pwd  # display the current directory
 cd /absolute/or/relative/path  # change directory (use .. to move up a level)
 ````
 
-Then, "clone" a project hosted on Github. This downloads a local copy to your computer.
+Then, "clone" a project hosted on Github. This downloads a copy to your computer.
 
 ````
 git clone https://github.com/ual/urbansim_parcel_bayarea.git
