@@ -46,11 +46,15 @@ If Git repeatedly asks for your Github.com login credentials, there's a way to p
 
 ## General workflow
 
+This is a workflow that we've found works well for multi-person projects: Before starting a work session, create a new branch. Periodically save your work to this branch. When a set of work is finished, use the web interface to create a "pull request" (PR) to merge your branch into the master codebase. Use the PR message field to explain and document the material you're adding. 
+
+Using pull requests will help avoid and resolve code conflicts, will communicate to others on the team what changes you've made, and will help create a clear record of our work. You can either merge a pull request yourself, or ask a colleague to review it first.
+
+Here are the steps in more detail:
+
 1. In the web interface, create a new "branch". Give it a short name without spaces. This should correspond to a small or medium-sized task, perhaps a day or two of work.
 
-   (You can think of the "master" branch being permanent and the others being temporary.)
-
-2. In the terminal, download ("pull") the remote changes and activate ("check out") the branch.
+2. In the terminal, download ("pull") the remote changes and then activate ("check out") the branch.
 
     ````
     git pull
@@ -58,7 +62,7 @@ If Git repeatedly asks for your Github.com login credentials, there's a way to p
     git checkout branch-name  # activate a different branch
     ````
 
-   On your computer, the visible files in the folder will correspond to the branch you've checked out in Git. The other versions are still there, just hidden.
+   The visible files on your computer will correspond to the branch you've checked out in Git. The other versions are still there, just hidden.
 
 3. Add and edit files however you like.
 
@@ -76,7 +80,16 @@ If Git repeatedly asks for your Github.com login credentials, there's a way to p
     git push
     ````
 
-6. When you're ready to merge your working branch into the "master" codebase, go to the web interface, select your branch, and create a "pull request".
+6. When you're ready to merge your work into the "master" codebase, go to the web interface, select your branch, and create a "pull request" (PR).
+
+    Use the message field to explain and document your work. You can either merge the pull request yourself, or ask a colleague to review it first.
+
+7. Cleanup. After merging the PR, the web interface will give you the option to delete your working branch. This is usually a good idea. Back in the command line, download the remote changes and switch back to another branch.
+
+    ```
+    git checkout master
+    git pull
+    ```
 
 
 ## Tips and troubleshooting
@@ -84,4 +97,3 @@ If Git repeatedly asks for your Github.com login credentials, there's a way to p
 If you forget to include a "commit" message, Git will drop you into a command line text editor to provide one. Often this is Vim, which has an inscrutable interface. Type `:q <return>` to exit.
 
 It's fine to leave some files untracked, like runtime cache files. To prevent them from coming up every time you run "git status", you can create a text file named ".gitignore" and list them in it.
-
