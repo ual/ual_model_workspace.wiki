@@ -67,7 +67,7 @@ If Git repeatedly asks for your Github.com login credentials, there's a way to p
     ````
     git status  # display list of new and edited files
     git add /path/to/a/new/file
-    git commit -a -m "One-line message describing the update"  # a = all, m = message
+    git commit -a -m "One-line description"  # a = all, m = message
     ````
 
    If you forget to include a message, Git will drop you into a command line text editor to provide one. Often this is Vim, which has an inscrutable interface. Type `:q <enter>` to exit.
