@@ -21,7 +21,7 @@ You'll use the Github web interface to:
 - provide feedback, track issues, edit the wiki
 - run automated tests, create versioned releases
 
-### Initial setup 
+### Getting started 
 
 Git is pre-installed on Mac and Linux (use the Terminal app or equivalent to access the command line). There are various GUI apps -- sometimes useful, but not necessary. (On Mac there's a free one made by Github and a paid one called Git Tower.)
 
