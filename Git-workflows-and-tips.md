@@ -2,7 +2,7 @@ Started by Sam Maurer, Sep 2018. Additions welcome.
 
 ### Intro and setup
 
-Git is a version control system for collaborative coding projects. It's like Dropbox, but with every sync and merge done manually.
+[Git](https://en.wikipedia.org/wiki/Git) is a version control system for collaborative coding projects. It's like Dropbox, but with every sync and merge done manually.
 
 "Git" is a command-line app that runs on your computer. "Github" is a website that hosts Git-based projects.
 
