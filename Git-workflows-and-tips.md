@@ -39,6 +39,43 @@ git clone https://github.com/ual/urbansim_parcel_bayarea.git
 cd urbansim_parcel_bayarea
 ````
 
-(This command line interface is called a [shell](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).)
+(The command line interface is called a [shell](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).)
 
 If Git repeatedly asks for your Github.com login credentials, there's a way to permanently register them (I forget the details; try Googling it).
+
+
+## General workflow
+
+1. In the web interface, create a new "branch". Give it a short name without spaces. This should correspond to a small or medium-sized task, perhaps a day or two of work.
+
+   (You can think of the "master" branch being permanent and the others being temporary.)
+
+2. In the terminal, download ("pull") the remote changes and activate ("check out") the branch.
+
+    ````
+    git pull
+    git branch  # display the active branch
+    git checkout branch-name  # activate a different branch
+    ````
+
+   On your computer, the visible files in the folder will correspond to the branch you've checked out in Git. The other versions are still there, just hidden.
+
+3. Add and edit files however you like.
+
+4. Periodically, "commit" your changes to Git's tracking system. New files have to be added before running the "commit" command. Files that are already being tracked can be included automatically.
+
+    ````
+    git status  # display list of new and edited files
+    git add /path/to/a/new/file
+    git commit -a -m "One-line message describing the update"  # a = all, m = message
+    ````
+
+   If you forget to include a message, Git will drop you into a command line text editor to provide one. Often this is Vim, which has an inscrutable interface. Type `:q <enter>` to exit.
+
+   It's fine to leave some files untracked, like runtime cache files. To prevent them from coming up every time you run "git status", you can create a text file named ".gitignore" and list them in it.
+
+5. "Push" your new commits to Github to make them visible in the web interface.
+
+    ````
+    git push
+    ````
