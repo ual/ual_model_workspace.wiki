@@ -1,6 +1,6 @@
 Started by Sam Maurer, Sep 2018. Additions welcome.
 
-## Intro and setup
+# Intro and setup
 
 [Git](https://en.wikipedia.org/wiki/Git) is a version control system for collaborative coding projects. It's like Dropbox, but with every sync and merge done manually.
 
@@ -44,7 +44,7 @@ cd urbansim_parcel_bayarea
 If Git repeatedly asks for your Github.com login credentials, there's a way to permanently register them (I forget the details; try Googling it).
 
 
-## General workflow
+# General workflow
 
 This is a workflow that we've found works well for multi-person projects: Before starting a work session, create a new branch. Periodically save your work to this branch. When a set of work is finished, use the web interface to create a "pull request" (PR) to merge your branch into the master codebase. Use the PR message field to explain and document the material you're adding. 
 
@@ -80,6 +80,8 @@ Here are the steps in more detail:
     git push
     ````
 
+    Repeat steps 3-5 as you continue working.
+
 6. When you're ready to merge your work into the "master" codebase, go to the web interface, select your branch, and create a "pull request" (PR).
 
     Use the message field to explain and document your work. You can either merge the pull request yourself, or ask a colleague to review it first.
@@ -92,8 +94,72 @@ Here are the steps in more detail:
     ```
 
 
-## Tips and troubleshooting
+# Tips and troubleshooting
 
-If you forget to include a "commit" message, Git will drop you into a command line text editor to provide one. Often this is Vim, which has an inscrutable interface. Type `:q <return>` to exit.
+#### Commit messages
+
+If you forget to include a commit message, Git will drop you into a command line text editor to provide one. Often this is Vim, which has an inscrutable interface. Type `:q <return>` to exit.
+
+If you need to edit the last commit message, ideally before pushing any changes to the web, you can use:
+
+```
+git commit --amend -m "new message"
+```
+
+#### Untracked files
 
 It's fine to leave some files untracked, like runtime cache files. To prevent them from coming up every time you run "git status", you can create a text file named ".gitignore" and list them in it.
+
+#### Moving, renaming, or deleting tracked files
+
+Git gets confused when you move, rename, or delete tracked files. But if you do it with Git commands rather than through the filesystem, it's fine:
+
+```
+git mv old-path new-path  # move or rename a tracked file
+git rm file-path  # delete a tracked file
+```
+
+#### Merging branches on the command line
+
+Some people prefer to maintain a permanent personal working branch instead of creating and deleting branches for each task. If you do this, you'll need to manually merge any changes to the master codebase back into your personal branch to keep it up to date:
+
+```
+git checkout master
+git pull
+git checkout sam-branch
+git pull
+git merge master  # merges changes from master into sam-branch
+git push
+```
+
+#### Resolving merge conflicts
+
+If you initiate a merge on the command line and there are conflicts that Git can't resolve, it will automatically mark up the affected files with plain-text banners showing which lines it's unable to reconcile. Open these files and resolve the conflicts (removing the banners and whatever code you don't want to keep), and then commit the changes. This will complete the merge.
+
+There's a similar process with pull requests initiated in the web interface. Github will warn you if there are conflicts, and prompt you to resolve them in an online text editor. 
+
+If you want to back out of a command-line merge that involves unexpected conflicts, use this:
+
+```
+git merge --abort
+```
+
+#### Rolling back mistakes
+
+There are many different ways to roll back mistakes, but it's often complicated. One of the advantages of not committing directly to the master branch is that you can always copy files to outside of the project directory, create a new branch, and re-implement the changes you want to keep. But here are some other options:
+
+```
+# Discard local changes that haven't been committed yet
+git stash
+git pull
+
+# Unstage files from pending commit, without losing changes
+git reset --soft HEAD
+
+# Discard changes to just one file
+git checkout <good-commit-hash> -- <file>  # (leave out the angle brackets)
+```
+
+#### Jupyter notebooks in Git
+
+Git manages Jupyter notebooks as raw JSON, which makes diffs hard to interpret and commit conflicts hard to resolve. If there are conflicts, it's generally easiest to just choose one file or the other. The Git warning gives you the commands to do that.
