@@ -70,12 +70,18 @@ If Git repeatedly asks for your Github.com login credentials, there's a way to p
     git commit -a -m "One-line description"  # a = all, m = message
     ````
 
-   If you forget to include a message, Git will drop you into a command line text editor to provide one. Often this is Vim, which has an inscrutable interface. Type `:q <enter>` to exit.
-
-   It's fine to leave some files untracked, like runtime cache files. To prevent them from coming up every time you run "git status", you can create a text file named ".gitignore" and list them in it.
-
 5. "Push" your new commits to Github to make them visible in the web interface.
 
     ````
     git push
     ````
+
+6. When you're ready to merge your working branch into the "master" codebase, go to the web interface, select your branch, and create a "pull request".
+
+
+## Tips and troubleshooting
+
+If you forget to include a "commit" message, Git will drop you into a command line text editor to provide one. Often this is Vim, which has an inscrutable interface. Type `:q <return>` to exit.
+
+It's fine to leave some files untracked, like runtime cache files. To prevent them from coming up every time you run "git status", you can create a text file named ".gitignore" and list them in it.
+
