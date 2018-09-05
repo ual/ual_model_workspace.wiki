@@ -22,7 +22,7 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 2. Make sure you have current copy of the base data
 3. Does the data match the [parcel model data spec](http://cloud.urbansim.com/docs/general/documentation/urbansim%20parcel%20model%20data.html), or equivalent unit model spec? If not, coordinate with others to implement a fix that will work across model steps. Save the notebook you use to generate any new data files, and update the data READMEs. 
 4. Import any model steps that are prerequisites for running the one you're working on, and make sure they work.
-5. Work with Paul to estimate a simple but empirically reasonable model step.
+5. Work with Paul to estimate a simple but empirically sensible model step.
 6. Do some validation and visualization of the inputs and outputs.
 7. Save your working notebooks, but also create a clean notebook that builds, saves, and validates the final version of the model step. These will be collected together into an end-to-end model.
 
