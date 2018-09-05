@@ -20,7 +20,7 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 #### Building a model step notebook
 1. Set up the required software packages on Rome server or local machine
 2. Make sure you have current copy of the base data
-3. Does the data match the [parcel model data spec](http://cloud.urbansim.com/docs/general/documentation/urbansim%20parcel%20model%20data.html)? If not, coordinate with others to implement a fix that will work across model steps. Save the notebook you use to generate any new data files, and update the data READMEs. 
+3. Does the data match the [parcel model data spec](http://cloud.urbansim.com/docs/general/documentation/urbansim%20parcel%20model%20data.html), or equivalent unit model spec? If not, coordinate with others to implement a fix that will work across model steps. Save the notebook you use to generate any new data files, and update the data READMEs. 
 4. Import any model steps that are prerequisites for running the one you're working on, and make sure they work.
 5. Work with Paul to estimate a simple but empirically reasonable model step.
 6. Do some validation and visualization of the inputs and outputs.
@@ -29,20 +29,72 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 
 ## Project outline and tasks
 
-#### General tasks
+#### High priority initial tasks
 
 - Make sure conda environment is up to date, and document the setup process in the main README or a wiki page -> Max? Sam?
-- Identify which data tables to use for the parcel model and unit model, document in the data READMEs -> Max? Paul?
+- Identify which data tables to use for the parcel model and unit model, and document this in the data READMEs -> Max? Paul? Sam?
+- Develop an official data spec for unit-based model
+
+#### Unit-based model without tenure
+
+1. Accessibility metrics, aka "network aggregations"  
+   (not yet templatized)
+2. Real estate price model: home sales
+3. Real estate price model: commercial rents
+4. Household relocation
+5. Household location choice  
+6. Firm relocation?
+7. Firm location choice?
+8. Household choice of workplace?
+9. Pro forma feasibility and real estate development  
+    (not yet templatized)
+10. Demographic transition  
+    (not yet templatized)
+
+Benchmark and validate full model. Develop policy scenarios for testing.
 
 
+#### Parcel-based model without tenure
+
+1. Accessibility metrics, aka "network aggregations"  
+   (not yet templatized)
+2. Real estate price model: home sales
+3. Real estate price model: commercial rents
+4. Household relocation
+5. Household location choice  
+6. Firm relocation?
+7. Firm location choice?
+8. Household choice of workplace?
+9. Pro forma feasibility and real estate development  
+    (not yet templatized)
+10. Demographic transition  
+    (not yet templatized)
+
+Benchmark and validate full model. Develop policy scenarios for testing.
 
 
+#### Research model: units with tenure and other characteristics
 
+1. Accessibility metrics, aka "network aggregations"  
+   (not yet templatized)
+2. Real estate price model: home sales
+3. Real estate price model: residential rents
+4. Real estate price model: commercial rents
+5. Household relocation: owners
+6. Household relocation: renters
+7. Household location choice: owners -- experiment with sampling
+8. Household location choice: renters -- experiment with sampling
+9. Firm relocation?
+10. Firm location choice?
+11. Household choice of workplace?
+12. Pro forma feasibility and real estate development  
+    (not yet templatized)
+13. Demographic transition  
+    (not yet templatized)
 
+Benchmark and validate full model. Develop policy scenarios for testing.
 
 
 ## Additional resources
 
 - Archival project outline and tasks, from summer 2018: [Google Doc](https://docs.google.com/document/d/1vMnY06-UJwfLWceb9dGmi_C1CWEAmb05gdf8ygnuJeQ/edit)
-
-- Working paper about UrbanSim Templates
