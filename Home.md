@@ -2,7 +2,7 @@
 
 UrbanSim models are made up of sequences of steps, each of which captures a single dynamic: home price prediction, household moves, etc. These steps fit together to produce detailed forecasts. 
 
-We're developing a template-based approach to make it easier to build and manage these model steps. One part of the project is [urbansim_templates](https://github.com/UDST/urbansim_templates), a library of python classes for abstract categories of steps: OLS models, binary logit models, multinomial logit models with sampling of alternatives, etc. 
+We're developing a template-based system to make it easier to build and manage these model steps. One part of the project is [urbansim_templates](https://github.com/UDST/urbansim_templates), a library of python classes for abstract categories of steps: OLS models, binary logit models, multinomial logit models with sampling of alternatives, etc. 
 
 Another part of the project is this repository. The goal is to build out a set of notebooks that represent a generically specified model of the Bay Area -- or two models, actually, one representing housing stock at the unit level and the other at the parcel or building level.
 
