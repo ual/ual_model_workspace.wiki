@@ -34,12 +34,14 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 
 ## Project outline and tasks
 
-#### High priority initial tasks
+#### Initial tasks
 
 - Identify which data tables to use for the model, and document this in the data READMEs -> Max? Paul? Sam?
 - Develop an official data spec for unit-based model
 - Which data still needs to be imputed? -> Max, Paul, Simon
 - Which model steps can proceed with the data we already have in place?
+
+
 
 #### Units with tenure
 
@@ -55,9 +57,11 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 9. Firm relocation
 10. Firm location choice
 11. Person's choice of workplace
-12. Pro forma feasibility and real estate development  
+12. Auto ownership choice
+13. Student's assignment to a  school
+14. Pro forma feasibility and real estate development  
     (not yet templatized)
-13. Demographic transition  
+15. Demographic transition  
     (not yet templatized)
 
 Benchmark and validate full model. Develop policy scenarios for testing.
