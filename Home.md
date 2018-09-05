@@ -17,9 +17,14 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 - API documentation for urbansim_templates: in the [python files](https://github.com/UDST/urbansim_templates/tree/master/urbansim_templates)
 - Wiki page on [Git workflows and tips](https://github.com/ual/urbansim_parcel_bayarea/wiki/Git-workflows-and-tips)
 
+#### Setting up the required software packages
+
+- See instructions in the [main README](https://github.com/ual/urbansim_parcel_bayarea) for setting up the conda environment
+- Feel free to create other environment files for specific projects as needed
+
 #### Building a model step notebook
 1. Set up the required software packages on Rome server or local machine
-2. Make sure you have current copy of the base data
+2. Make sure you have current copy of the base data (data is not tracked by Git because the files are too large)
 3. Does the data match the [parcel model data spec](http://cloud.urbansim.com/docs/general/documentation/urbansim%20parcel%20model%20data.html), or equivalent unit model spec? If not, coordinate with others to implement a fix that will work across model steps. Save the notebook you use to generate any new data files, and update the data READMEs. 
 4. Import any model steps that are prerequisites for running the one you're working on, and make sure they work.
 5. Work with Paul to estimate a simple but empirically sensible model step.
@@ -31,7 +36,6 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 
 #### High priority initial tasks
 
-- Make sure conda environment is up to date, and document the setup process in the main README or a wiki page -> Max? Sam?
 - Identify which data tables to use for the parcel model and unit model, and document this in the data READMEs -> Max? Paul? Sam?
 - Develop an official data spec for unit-based model
 
