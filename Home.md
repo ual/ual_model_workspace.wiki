@@ -39,7 +39,7 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 - Identify which data tables to use for the model, and document this in the data READMEs -> Max? Paul? Sam?
 - Develop an official data spec for unit-based model
 - Which data still needs to be imputed? -> Max, Paul, Simon
-
+- Which model steps can proceed with the data we already have in place?
 
 #### Units with tenure
 
@@ -47,14 +47,14 @@ These models will support a variety of other efforts: extending UrbanSim to capt
    (not yet templatized)
 2. Real estate price model: home sales
 3. Real estate price model: residential rents
-4. Real estate price model: commercial rents
-5. Household relocation: owners
-6. Household relocation: renters
-7. Household location choice: owners
-8. Household location choice: renters
-9. Firm relocation?
-10. Firm location choice?
-11. Household choice of workplace?
+4. Household relocation: owners
+5. Household relocation: renters
+6. Household location choice: owners
+7. Household location choice: renters
+8. Real estate price model: commercial rents (can proceed with current data)
+9. Firm relocation
+10. Firm location choice
+11. Person's choice of workplace
 12. Pro forma feasibility and real estate development  
     (not yet templatized)
 13. Demographic transition  
