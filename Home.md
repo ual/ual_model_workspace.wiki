@@ -36,48 +36,12 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 
 #### High priority initial tasks
 
-- Identify which data tables to use for the parcel model and unit model, and document this in the data READMEs -> Max? Paul? Sam?
+- Identify which data tables to use for the model, and document this in the data READMEs -> Max? Paul? Sam?
 - Develop an official data spec for unit-based model
-
-#### Unit-based model without tenure
-
-1. Accessibility metrics, aka "network aggregations"  
-   (not yet templatized)
-2. Real estate price model: home sales
-3. Real estate price model: commercial rents
-4. Household relocation
-5. Household location choice  
-6. Firm relocation?
-7. Firm location choice?
-8. Household choice of workplace?
-9. Pro forma feasibility and real estate development  
-    (not yet templatized)
-10. Demographic transition  
-    (not yet templatized)
-
-Benchmark and validate full model. Develop policy scenarios for testing.
+- Which data still needs to be imputed? -> Max, Paul, Simon
 
 
-#### Parcel-based model without tenure
-
-1. Accessibility metrics, aka "network aggregations"  
-   (not yet templatized)
-2. Real estate price model: home sales
-3. Real estate price model: commercial rents
-4. Household relocation
-5. Household location choice  
-6. Firm relocation?
-7. Firm location choice?
-8. Household choice of workplace?
-9. Pro forma feasibility and real estate development  
-    (not yet templatized)
-10. Demographic transition  
-    (not yet templatized)
-
-Benchmark and validate full model. Develop policy scenarios for testing.
-
-
-#### Research model: units with tenure and other characteristics
+#### Units with tenure
 
 1. Accessibility metrics, aka "network aggregations"  
    (not yet templatized)
@@ -86,8 +50,8 @@ Benchmark and validate full model. Develop policy scenarios for testing.
 4. Real estate price model: commercial rents
 5. Household relocation: owners
 6. Household relocation: renters
-7. Household location choice: owners -- experiment with sampling
-8. Household location choice: renters -- experiment with sampling
+7. Household location choice: owners
+8. Household location choice: renters
 9. Firm relocation?
 10. Firm location choice?
 11. Household choice of workplace?
