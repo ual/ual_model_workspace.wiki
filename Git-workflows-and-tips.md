@@ -121,7 +121,7 @@ git rm file-path  # delete a tracked file
 
 #### Merging branches on the command line
 
-Some people prefer to maintain a permanent personal working branch instead of creating and deleting branches for each task. If you do this, you'll need to manually merge any changes to the master codebase back into your personal branch to keep it up to date:
+Some people prefer to maintain a permanent personal working branch instead of creating and deleting branches for each task. If you do this, you'll need to manually merge any changes in the master codebase back into your personal branch to keep it up to date:
 
 ```
 git checkout master
@@ -131,6 +131,35 @@ git pull
 git merge master  # merges changes from master into sam-branch
 git push
 ```
+
+#### Pruning local branches after merging a PR
+
+Deleting a branch on Github will not delete it from your local copy of the repository. If this gets annoying, you can "prune" your local copy. 
+
+This takes two steps. First, Git can automatically remove references to remote Github branches that don't exist any more. This doesn't remove the copies that you've worked on locally, though. You can delete them manually.
+
+```
+git remote prune origin  # prune references to remote branches
+git branch  # list local branches
+git branch -d branch-name  # delete a local branch
+```
+
+
+#### Understanding "remotes"
+
+Your local copy of a Git repository uses "remotes" to synchronize with other copies. For example, when you clone a repo from Github, its URL is saved as a remote named "origin". 
+
+```
+git remote -v  # list remotes
+```
+
+You can edit this if the Github URL changes, or add additional remotes if you want to do things like merge changes from one fork of a repository into another.
+
+```
+git remote add upstream https://github.com/acct/repo.git  # add a remote named "upstream"
+git remote set-url upstream https://github.com/acct/new-name.git  # change url
+```
+
 
 #### Resolving merge conflicts
 
