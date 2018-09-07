@@ -156,8 +156,10 @@ git remote -v  # list remotes
 You can edit this if the Github URL changes, or add additional remotes if you want to do things like merge changes from one fork of a repository into another.
 
 ```
-git remote add upstream https://github.com/acct/repo.git  # add a remote named "upstream"
-git remote set-url upstream https://github.com/acct/new-name.git  # change url
+git remote set-url origin https://github.com/acct/repo.git
+
+# add a remote named "upstream"
+git remote add upstream https://github.com/acct/repo.git
 ```
 
 
