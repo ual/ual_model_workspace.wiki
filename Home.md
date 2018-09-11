@@ -13,7 +13,7 @@ These models will support a variety of other efforts: extending UrbanSim to capt
 
 ## Development guide
 
-- Basic demo of templates: [Initialization-demo.ipynb](https://github.com/ual/urbansim_parcel_bayarea/blob/docs-and-reorg/general-notebooks/Initialization-demo.ipynb)
+- Basic demo of templates: [Initialization-demo.ipynb](https://github.com/ual/urbansim_parcel_bayarea/blob/master/general-notebooks/Initialization-demo.ipynb)
 - API documentation for urbansim_templates: in the [python files](https://github.com/UDST/urbansim_templates/tree/master/urbansim_templates)
 - Wiki page on [Git workflows and tips](https://github.com/ual/urbansim_parcel_bayarea/wiki/Git-workflows-and-tips)
 
